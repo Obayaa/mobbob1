@@ -1,9 +1,9 @@
 // Mock API service for account and transaction data
 const MOCK_ACCOUNT = {
-//   accountName: "Kwame Mensah",
-//   accountNumber: "GH-4821-0093-7764",
-//   currency: "GHS",
-//   balance: 48250.75,
+  accountName: "Kwame Mensah",
+  accountNumber: "GH-4821-0093-7764",
+  currency: "GHS",
+  balance: 48250.75,
 };
 
 export const MOCK_TRANSACTIONS = [
